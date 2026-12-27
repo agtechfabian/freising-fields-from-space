@@ -47,9 +47,10 @@ Since January 2022, Sentinel-2 values have included an offset of 1000 that must 
 
 ## Limits
 
-- I checked the 12 hop patches by eye on satellite photos in QGIS, with AI help. Ten clearly show hop rows, one is half hidden by cloud, and one shows bare soil with no hop rows. The photos may be from another year. Leaving out the two unclear patches does not change the peak.
+- The crop names come from a map made by a model, not from farmers or field visits. Its authors report F1 scores of 0.95 for wheat and maize for 2024, but say hops could not be evaluated reliably.
 - That map was itself made from Sentinel-2 and Landsat images. So this project describes how the mapped crops look through the season. It does not independently prove the crop types.
-- The patches are groups of same-crop pixels, not official field boundaries. Two neighbouring wheat fields can be counted as one.
+- I checked the 12 hop patches by eye on satellite photos in QGIS, with AI help. Ten clearly show hop rows, one is half hidden by cloud, and one shows bare soil with no hop rows. The photos may be from another year. Leaving out the two unclear patches does not change the peak.
+- The patches are groups of same-crop pixels, not official field boundaries. Two neighbouring fields can be counted as one, with a farm track between them.
 - 12 fields per crop in one area and one year is a small sample.
 - In hop gardens the satellite sees rows, soil and any plants between the rows, not only the hops.
 - Cloud leaves gaps, the longest from early July to early August. The true peak of maize and hops may fall inside that gap.
