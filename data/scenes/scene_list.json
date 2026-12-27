@@ -1,0 +1,460 @@
+{
+ "settings": [
+  "32/U/QU",
+  2025,
+  [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  60
+ ],
+ "scenes": [
+  {
+   "id": "S2C_32UQU_20250303_0_L2A",
+   "date": "2025-03-03",
+   "links": {
+    "red": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/3/S2C_32UQU_20250303_0_L2A/B04.tif",
+    "nir": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/3/S2C_32UQU_20250303_0_L2A/B08.tif",
+    "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/3/S2C_32UQU_20250303_0_L2A/SCL.tif"
+   }
+  },
+  {
+   "id": "S2C_32UQU_20250306_0_L2A",
+   "date": "2025-03-06",
+   "links": {
+    "red": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/3/S2C_32UQU_20250306_0_L2A/B04.tif",
+    "nir": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/3/S2C_32UQU_20250306_0_L2A/B08.tif",
+    "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/3/S2C_32UQU_20250306_0_L2A/SCL.tif"
+   }
+  },
+  {
+   "id": "S2B_32UQU_20250308_0_L2A",
+   "date": "2025-03-08",
+   "links": {
+    "red": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/3/S2B_32UQU_20250308_0_L2A/B04.tif",
+    "nir": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/3/S2B_32UQU_20250308_0_L2A/B08.tif",
+    "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/3/S2B_32UQU_20250308_0_L2A/SCL.tif"
+   }
+  },
+  {
+   "id": "S2B_32UQU_20250311_0_L2A",
+   "date": "2025-03-11",
+   "links": {
+    "red": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/3/S2B_32UQU_20250311_0_L2A/B04.tif",
+    "nir": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/3/S2B_32UQU_20250311_0_L2A/B08.tif",
+    "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/3/S2B_32UQU_20250311_0_L2A/SCL.tif"
+   }
+  },
+  {
+   "id": "S2B_32UQU_20250318_1_L2A",
+   "date": "2025-03-18",
+   "links": {
+    "red": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/3/S2B_32UQU_20250318_1_L2A/B04.tif",
+    "nir": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/3/S2B_32UQU_20250318_1_L2A/B08.tif",
+    "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/3/S2B_32UQU_20250318_1_L2A/SCL.tif"
+   }
+  },
+  {
+   "id": "S2B_32UQU_20250328_0_L2A",
+   "date": "2025-03-28",
+   "links": {
+    "red": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/3/S2B_32UQU_20250328_0_L2A/B04.tif",
+    "nir": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/3/S2B_32UQU_20250328_0_L2A/B08.tif",
+    "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/3/S2B_32UQU_20250328_0_L2A/SCL.tif"
+   }
+  },
+  {
+   "id": "S2C_32UQU_20250402_0_L2A",
+   "date": "2025-04-02",
+   "links": {
+    "red": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/4/S2C_32UQU_20250402_0_L2A/B04.tif",
+    "nir": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/4/S2C_32UQU_20250402_0_L2A/B08.tif",
+    "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/4/S2C_32UQU_20250402_0_L2A/SCL.tif"
+   }
+  },
+  {
+   "id": "S2A_32UQU_20250404_0_L2A",
+   "date": "2025-04-04",
+   "links": {
+    "red": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/4/S2A_32UQU_20250404_0_L2A/B04.tif",
+    "nir": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/4/S2A_32UQU_20250404_0_L2A/B08.tif",
+    "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/4/S2A_32UQU_20250404_0_L2A/SCL.tif"
+   }
+  },
+  {
+   "id": "S2C_32UQU_20250405_0_L2A",
+   "date": "2025-04-05",
+   "links": {
+    "red": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/4/S2C_32UQU_20250405_0_L2A/B04.tif",
+    "nir": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/4/S2C_32UQU_20250405_0_L2A/B08.tif",
+    "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/4/S2C_32UQU_20250405_0_L2A/SCL.tif"
+   }
+  },
+  {
+   "id": "S2B_32UQU_20250407_0_L2A",
+   "date": "2025-04-07",
+   "links": {
+    "red": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/4/S2B_32UQU_20250407_0_L2A/B04.tif",
+    "nir": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/4/S2B_32UQU_20250407_0_L2A/B08.tif",
+    "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/4/S2B_32UQU_20250407_0_L2A/SCL.tif"
+   }
+  },
+  {
+   "id": "S2C_32UQU_20250412_0_L2A",
+   "date": "2025-04-12",
+   "links": {
+    "red": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/4/S2C_32UQU_20250412_0_L2A/B04.tif",
+    "nir": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/4/S2C_32UQU_20250412_0_L2A/B08.tif",
+    "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/4/S2C_32UQU_20250412_0_L2A/SCL.tif"
+   }
+  },
+  {
+   "id": "S2B_32UQU_20250430_0_L2A",
+   "date": "2025-04-30",
+   "links": {
+    "red": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/4/S2B_32UQU_20250430_0_L2A/B04.tif",
+    "nir": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/4/S2B_32UQU_20250430_0_L2A/B08.tif",
+    "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/4/S2B_32UQU_20250430_0_L2A/SCL.tif"
+   }
+  },
+  {
+   "id": "S2C_32UQU_20250502_0_L2A",
+   "date": "2025-05-02",
+   "links": {
+    "red": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/5/S2C_32UQU_20250502_0_L2A/B04.tif",
+    "nir": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/5/S2C_32UQU_20250502_0_L2A/B08.tif",
+    "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/5/S2C_32UQU_20250502_0_L2A/SCL.tif"
+   }
+  },
+  {
+   "id": "S2B_32UQU_20250510_0_L2A",
+   "date": "2025-05-10",
+   "links": {
+    "red": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/5/S2B_32UQU_20250510_0_L2A/B04.tif",
+    "nir": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/5/S2B_32UQU_20250510_0_L2A/B08.tif",
+    "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/5/S2B_32UQU_20250510_0_L2A/SCL.tif"
+   }
+  },
+  {
+   "id": "S2C_32UQU_20250512_0_L2A",
+   "date": "2025-05-12",
+   "links": {
+    "red": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/5/S2C_32UQU_20250512_0_L2A/B04.tif",
+    "nir": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/5/S2C_32UQU_20250512_0_L2A/B08.tif",
+    "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/5/S2C_32UQU_20250512_0_L2A/SCL.tif"
+   }
+  },
+  {
+   "id": "S2A_32UQU_20250514_1_L2A",
+   "date": "2025-05-14",
+   "links": {
+    "red": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/5/S2A_32UQU_20250514_1_L2A/B04.tif",
+    "nir": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/5/S2A_32UQU_20250514_1_L2A/B08.tif",
+    "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/5/S2A_32UQU_20250514_1_L2A/SCL.tif"
+   }
+  },
+  {
+   "id": "S2A_32UQU_20250517_1_L2A",
+   "date": "2025-05-17",
+   "links": {
+    "red": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/5/S2A_32UQU_20250517_1_L2A/B04.tif",
+    "nir": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/5/S2A_32UQU_20250517_1_L2A/B08.tif",
+    "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/5/S2A_32UQU_20250517_1_L2A/SCL.tif"
+   }
+  },
+  {
+   "id": "S2B_32UQU_20250520_0_L2A",
+   "date": "2025-05-20",
+   "links": {
+    "red": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/5/S2B_32UQU_20250520_0_L2A/B04.tif",
+    "nir": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/5/S2B_32UQU_20250520_0_L2A/B08.tif",
+    "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/5/S2B_32UQU_20250520_0_L2A/SCL.tif"
+   }
+  },
+  {
+   "id": "S2B_32UQU_20250606_1_L2A",
+   "date": "2025-06-06",
+   "links": {
+    "red": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/6/S2B_32UQU_20250606_1_L2A/B04.tif",
+    "nir": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/6/S2B_32UQU_20250606_1_L2A/B08.tif",
+    "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/6/S2B_32UQU_20250606_1_L2A/SCL.tif"
+   }
+  },
+  {
+   "id": "S2B_32UQU_20250609_0_L2A",
+   "date": "2025-06-09",
+   "links": {
+    "red": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/6/S2B_32UQU_20250609_0_L2A/B04.tif",
+    "nir": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/6/S2B_32UQU_20250609_0_L2A/B08.tif",
+    "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/6/S2B_32UQU_20250609_0_L2A/SCL.tif"
+   }
+  },
+  {
+   "id": "S2C_32UQU_20250611_0_L2A",
+   "date": "2025-06-11",
+   "links": {
+    "red": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/6/S2C_32UQU_20250611_0_L2A/B04.tif",
+    "nir": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/6/S2C_32UQU_20250611_0_L2A/B08.tif",
+    "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/6/S2C_32UQU_20250611_0_L2A/SCL.tif"
+   }
+  },
+  {
+   "id": "S2A_32UQU_20250613_1_L2A",
+   "date": "2025-06-13",
+   "links": {
+    "red": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/6/S2A_32UQU_20250613_1_L2A/B04.tif",
+    "nir": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/6/S2A_32UQU_20250613_1_L2A/B08.tif",
+    "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/6/S2A_32UQU_20250613_1_L2A/SCL.tif"
+   }
+  },
+  {
+   "id": "S2C_32UQU_20250614_0_L2A",
+   "date": "2025-06-14",
+   "links": {
+    "red": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/6/S2C_32UQU_20250614_0_L2A/B04.tif",
+    "nir": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/6/S2C_32UQU_20250614_0_L2A/B08.tif",
+    "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/6/S2C_32UQU_20250614_0_L2A/SCL.tif"
+   }
+  },
+  {
+   "id": "S2B_32UQU_20250619_0_L2A",
+   "date": "2025-06-19",
+   "links": {
+    "red": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/6/S2B_32UQU_20250619_0_L2A/B04.tif",
+    "nir": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/6/S2B_32UQU_20250619_0_L2A/B08.tif",
+    "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/6/S2B_32UQU_20250619_0_L2A/SCL.tif"
+   }
+  },
+  {
+   "id": "S2C_32UQU_20250621_0_L2A",
+   "date": "2025-06-21",
+   "links": {
+    "red": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/6/S2C_32UQU_20250621_0_L2A/B04.tif",
+    "nir": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/6/S2C_32UQU_20250621_0_L2A/B08.tif",
+    "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/6/S2C_32UQU_20250621_0_L2A/SCL.tif"
+   }
+  },
+  {
+   "id": "S2A_32UQU_20250623_0_L2A",
+   "date": "2025-06-23",
+   "links": {
+    "red": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/6/S2A_32UQU_20250623_0_L2A/B04.tif",
+    "nir": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/6/S2A_32UQU_20250623_0_L2A/B08.tif",
+    "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/6/S2A_32UQU_20250623_0_L2A/SCL.tif"
+   }
+  },
+  {
+   "id": "S2C_32UQU_20250624_0_L2A",
+   "date": "2025-06-24",
+   "links": {
+    "red": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/6/S2C_32UQU_20250624_0_L2A/B04.tif",
+    "nir": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/6/S2C_32UQU_20250624_0_L2A/B08.tif",
+    "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/6/S2C_32UQU_20250624_0_L2A/SCL.tif"
+   }
+  },
+  {
+   "id": "S2B_32UQU_20250626_0_L2A",
+   "date": "2025-06-26",
+   "links": {
+    "red": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/6/S2B_32UQU_20250626_0_L2A/B04.tif",
+    "nir": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/6/S2B_32UQU_20250626_0_L2A/B08.tif",
+    "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/6/S2B_32UQU_20250626_0_L2A/SCL.tif"
+   }
+  },
+  {
+   "id": "S2C_32UQU_20250701_0_L2A",
+   "date": "2025-07-01",
+   "links": {
+    "red": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/7/S2C_32UQU_20250701_0_L2A/B04.tif",
+    "nir": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/7/S2C_32UQU_20250701_0_L2A/B08.tif",
+    "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/7/S2C_32UQU_20250701_0_L2A/SCL.tif"
+   }
+  },
+  {
+   "id": "S2A_32UQU_20250703_0_L2A",
+   "date": "2025-07-03",
+   "links": {
+    "red": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/7/S2A_32UQU_20250703_0_L2A/B04.tif",
+    "nir": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/7/S2A_32UQU_20250703_0_L2A/B08.tif",
+    "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/7/S2A_32UQU_20250703_0_L2A/SCL.tif"
+   }
+  },
+  {
+   "id": "S2A_32UQU_20250713_0_L2A",
+   "date": "2025-07-13",
+   "links": {
+    "red": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/7/S2A_32UQU_20250713_0_L2A/B04.tif",
+    "nir": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/7/S2A_32UQU_20250713_0_L2A/B08.tif",
+    "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/7/S2A_32UQU_20250713_0_L2A/SCL.tif"
+   }
+  },
+  {
+   "id": "S2B_32UQU_20250719_0_L2A",
+   "date": "2025-07-19",
+   "links": {
+    "red": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/7/S2B_32UQU_20250719_0_L2A/B04.tif",
+    "nir": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/7/S2B_32UQU_20250719_0_L2A/B08.tif",
+    "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/7/S2B_32UQU_20250719_0_L2A/SCL.tif"
+   }
+  },
+  {
+   "id": "S2A_32UQU_20250723_0_L2A",
+   "date": "2025-07-23",
+   "links": {
+    "red": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/7/S2A_32UQU_20250723_0_L2A/B04.tif",
+    "nir": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/7/S2A_32UQU_20250723_0_L2A/B08.tif",
+    "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/7/S2A_32UQU_20250723_0_L2A/SCL.tif"
+   }
+  },
+  {
+   "id": "S2B_32UQU_20250805_1_L2A",
+   "date": "2025-08-05",
+   "links": {
+    "red": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/8/S2B_32UQU_20250805_1_L2A/B04.tif",
+    "nir": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/8/S2B_32UQU_20250805_1_L2A/B08.tif",
+    "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/8/S2B_32UQU_20250805_1_L2A/SCL.tif"
+   }
+  },
+  {
+   "id": "S2B_32UQU_20250808_0_L2A",
+   "date": "2025-08-08",
+   "links": {
+    "red": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/8/S2B_32UQU_20250808_0_L2A/B04.tif",
+    "nir": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/8/S2B_32UQU_20250808_0_L2A/B08.tif",
+    "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/8/S2B_32UQU_20250808_0_L2A/SCL.tif"
+   }
+  },
+  {
+   "id": "S2A_32UQU_20250812_0_L2A",
+   "date": "2025-08-12",
+   "links": {
+    "red": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/8/S2A_32UQU_20250812_0_L2A/B04.tif",
+    "nir": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/8/S2A_32UQU_20250812_0_L2A/B08.tif",
+    "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/8/S2A_32UQU_20250812_0_L2A/SCL.tif"
+   }
+  },
+  {
+   "id": "S2C_32UQU_20250813_0_L2A",
+   "date": "2025-08-13",
+   "links": {
+    "red": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/8/S2C_32UQU_20250813_0_L2A/B04.tif",
+    "nir": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/8/S2C_32UQU_20250813_0_L2A/B08.tif",
+    "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/8/S2C_32UQU_20250813_0_L2A/SCL.tif"
+   }
+  },
+  {
+   "id": "S2B_32UQU_20250815_1_L2A",
+   "date": "2025-08-15",
+   "links": {
+    "red": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/8/S2B_32UQU_20250815_1_L2A/B04.tif",
+    "nir": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/8/S2B_32UQU_20250815_1_L2A/B08.tif",
+    "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/8/S2B_32UQU_20250815_1_L2A/SCL.tif"
+   }
+  },
+  {
+   "id": "S2B_32UQU_20250818_0_L2A",
+   "date": "2025-08-18",
+   "links": {
+    "red": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/8/S2B_32UQU_20250818_0_L2A/B04.tif",
+    "nir": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/8/S2B_32UQU_20250818_0_L2A/B08.tif",
+    "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/8/S2B_32UQU_20250818_0_L2A/SCL.tif"
+   }
+  },
+  {
+   "id": "S2C_32UQU_20250820_0_L2A",
+   "date": "2025-08-20",
+   "links": {
+    "red": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/8/S2C_32UQU_20250820_0_L2A/B04.tif",
+    "nir": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/8/S2C_32UQU_20250820_0_L2A/B08.tif",
+    "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/8/S2C_32UQU_20250820_0_L2A/SCL.tif"
+   }
+  },
+  {
+   "id": "S2B_32UQU_20250825_0_L2A",
+   "date": "2025-08-25",
+   "links": {
+    "red": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/8/S2B_32UQU_20250825_0_L2A/B04.tif",
+    "nir": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/8/S2B_32UQU_20250825_0_L2A/B08.tif",
+    "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/8/S2B_32UQU_20250825_0_L2A/SCL.tif"
+   }
+  },
+  {
+   "id": "S2A_32UQU_20250901_0_L2A",
+   "date": "2025-09-01",
+   "links": {
+    "red": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/9/S2A_32UQU_20250901_0_L2A/B04.tif",
+    "nir": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/9/S2A_32UQU_20250901_0_L2A/B08.tif",
+    "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/9/S2A_32UQU_20250901_0_L2A/SCL.tif"
+   }
+  },
+  {
+   "id": "S2B_32UQU_20250904_2_L2A",
+   "date": "2025-09-04",
+   "links": {
+    "red": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/9/S2B_32UQU_20250904_2_L2A/B04.tif",
+    "nir": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/9/S2B_32UQU_20250904_2_L2A/B08.tif",
+    "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/9/S2B_32UQU_20250904_2_L2A/SCL.tif"
+   }
+  },
+  {
+   "id": "S2C_32UQU_20250919_0_L2A",
+   "date": "2025-09-19",
+   "links": {
+    "red": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/9/S2C_32UQU_20250919_0_L2A/B04.tif",
+    "nir": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/9/S2C_32UQU_20250919_0_L2A/B08.tif",
+    "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/9/S2C_32UQU_20250919_0_L2A/SCL.tif"
+   }
+  },
+  {
+   "id": "S2A_32UQU_20250921_1_L2A",
+   "date": "2025-09-21",
+   "links": {
+    "red": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/9/S2A_32UQU_20250921_1_L2A/B04.tif",
+    "nir": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/9/S2A_32UQU_20250921_1_L2A/B08.tif",
+    "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/9/S2A_32UQU_20250921_1_L2A/SCL.tif"
+   }
+  },
+  {
+   "id": "S2A_32UQU_20251001_0_L2A",
+   "date": "2025-10-01",
+   "links": {
+    "red": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/10/S2A_32UQU_20251001_0_L2A/B04.tif",
+    "nir": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/10/S2A_32UQU_20251001_0_L2A/B08.tif",
+    "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/10/S2A_32UQU_20251001_0_L2A/SCL.tif"
+   }
+  },
+  {
+   "id": "S2C_32UQU_20251002_0_L2A",
+   "date": "2025-10-02",
+   "links": {
+    "red": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/10/S2C_32UQU_20251002_0_L2A/B04.tif",
+    "nir": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/10/S2C_32UQU_20251002_0_L2A/B08.tif",
+    "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/10/S2C_32UQU_20251002_0_L2A/SCL.tif"
+   }
+  },
+  {
+   "id": "S2B_32UQU_20251014_1_L2A",
+   "date": "2025-10-14",
+   "links": {
+    "red": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/10/S2B_32UQU_20251014_1_L2A/B04.tif",
+    "nir": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/10/S2B_32UQU_20251014_1_L2A/B08.tif",
+    "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/10/S2B_32UQU_20251014_1_L2A/SCL.tif"
+   }
+  },
+  {
+   "id": "S2C_32UQU_20251029_0_L2A",
+   "date": "2025-10-29",
+   "links": {
+    "red": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/10/S2C_32UQU_20251029_0_L2A/B04.tif",
+    "nir": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/10/S2C_32UQU_20251029_0_L2A/B08.tif",
+    "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2025/10/S2C_32UQU_20251029_0_L2A/SCL.tif"
+   }
+  }
+ ]
+}
